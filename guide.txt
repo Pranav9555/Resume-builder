@@ -1,0 +1,44 @@
+install :  npm i express mongoose bcryptjs jsonwebtoken cors dotenv multer nodemon & write type: module in package
+- make db.js file in config & import it in server.js
+- make new userModel in model
+- make new file userController.js
+- make new file authMiddleware.js in Middleware
+- userRoutes in routes
+
+- create ResumeModel in model & now create ResumeController in controller
+- creatt uploadMiddleware.js in middleware
+- create uploadImages in controller write code
+- create resumeRoutes.js in routes & write file code in server.js
+
+** to check login first copy token and then at http://localhost:3000/api/resume in header add authorization : Bearer <token> and then in body paste dummy code of resume(got from video link)
+
+
+**** frontend ******8
+- install - npm i react-router-dom & npm i lucide-react & npm i axios
+- setup tailwind 
+- make LandingPage.jsx & copy images and dummyStyle.js in assets and also copy index.css 
+- make utils >  apiPath.js & then make axiosInstance.js 
+-  create UserContext.js
+- export it in app.jsx
+- create Cards.jsx in components
+- make 3 files modal,login,signup in compoentns & write in modals then make new file Input
+- make file helper.js in utils & now write login 
+- make  dashBoardLayout.jsx and then navbar.jsx
+- make file createResumeForm.jsx 
+- install npm i react toastify & npm i react-hot-toast & npm i moment
+- copy code Input.jsx from github and paste into Input.jsx
+- mak new file colors.js copy code from github whole
+- npm i jspdf & import srcipt in index.html and add this line window.jspdf
+- make 4 file data.js,helper.js , uploadImage.js, ResumeSection.jsx in util copy code from github.
+- make 3 file TemplateThree.jsx , TemplateOne.jsx, TemplateTwo.jsx in components copy code from github.
+- make file ThemeSelector.jsx write code and make file Tabs.jsx
+- make renderResume , Progress, stepProgress .
+
+- npm i react-feather & npm i react-icons
+- make A4.CSS paste code from github.
+- copy code of Form.jsx
+
+
+** error that can get at end : updateBaseWidth i change name of this to updateResumeWidth this in ThemeSelector - 107 line
+, TABS FILE, ThemeSelector COMMENTED CODE 
+NPM I  HTML2CANVAS
